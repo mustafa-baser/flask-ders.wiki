@@ -41,6 +41,6 @@ ekleyin ve bunu template gönderin:
 
 Şimdi tarayıcıda şu şekilde görünecektir. 
 
-![Dosya Listeleme](/docs/img/dosya_listesi.png)
+![Dosya Listeleme](docs/img/dosya_listesi.png)
 
 
